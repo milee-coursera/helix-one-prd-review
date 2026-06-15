@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<title>Helix Experience Architecture — Wireframes</title>
+<title>Helix Design Thinking</title>
 <style>
   :root {
     --bg-primary: #f5f5f7;
@@ -161,8 +161,8 @@
 <div class="container">
 
 <header>
-  <h1>Helix Experience Architecture</h1>
-  <p class="subtitle">Wireframes companion to <code>spec.md</code> — scannable reference for designers, PMs, engineers.</p>
+  <h1>Helix Design Thinking</h1>
+  <p class="subtitle">Wireframe blocks and first-principles thinking around the learning experience.</p>
 </header>
 
 <!-- ================================================================ -->
@@ -334,28 +334,28 @@
   <div class="grid-3">
     <div class="card">
       <p class="label">01</p>
-      <p style="font-size: 14px; font-weight: 600; margin: 6px 0;">Capability-spine</p>
-      <p style="font-size: 12px; line-height: 1.55; color: var(--text-secondary); margin: 0;">A pathway leads to a verifiable capability, not a course finish. Lessons ladder up to "you'll be able to" statements.</p>
+      <p style="font-size: 14px; font-weight: 600; margin: 6px 0;">Pathways earn capabilities</p>
+      <p style="font-size: 12px; line-height: 1.55; color: var(--text-secondary); margin: 0;">A pathway is a theme; each capability inside it is what the learner proves they can do. Lessons ladder up to a capability; verification earns the wallet entry.</p>
     </div>
     <div class="card">
       <p class="label">02</p>
-      <p style="font-size: 14px; font-weight: 600; margin: 6px 0;">Autonomy arc</p>
-      <p style="font-size: 12px; line-height: 1.55; color: var(--text-secondary); margin: 0;">AI backs off as the learner builds capability. Heavy early · absent during verification.</p>
+      <p style="font-size: 14px; font-weight: 600; margin: 6px 0;">AI scaffolds, doesn't solve</p>
+      <p style="font-size: 12px; line-height: 1.55; color: var(--text-secondary); margin: 0;">Support is layered: hints before explanations · explanations before worked examples · worked examples before doing it for the learner. The goal is the learner doing it themselves.</p>
     </div>
     <div class="card">
       <p class="label">03</p>
       <p style="font-size: 14px; font-weight: 600; margin: 6px 0;">One voice, one room</p>
-      <p style="font-size: 12px; line-height: 1.55; color: var(--text-secondary); margin: 0;">All agents speak through Helix. The chat thread is the room; lessons render inside it.</p>
+      <p style="font-size: 12px; line-height: 1.55; color: var(--text-secondary); margin: 0;">All agents speak through Helix. The chat thread is the room; lessons render inside it. No separate course pages.</p>
     </div>
     <div class="card">
       <p class="label">04</p>
-      <p style="font-size: 14px; font-weight: 600; margin: 6px 0;">Strict wallet boundary</p>
-      <p style="font-size: 12px; line-height: 1.55; color: var(--text-secondary); margin: 0;">Wallet = verified capabilities only. Learning Record = everything else.</p>
+      <p style="font-size: 14px; font-weight: 600; margin: 6px 0;">Follow-ups live with their context</p>
+      <p style="font-size: 12px; line-height: 1.55; color: var(--text-secondary); margin: 0;">Chips, options, and affordances anchor to the message or widget they belong to — not to a global toolbar. The composer stays free-form.</p>
     </div>
     <div class="card">
       <p class="label">05</p>
-      <p style="font-size: 14px; font-weight: 600; margin: 6px 0;">North Star</p>
-      <p style="font-size: 12px; line-height: 1.55; color: var(--text-secondary); margin: 0;">Can the learner do this without AI, in a context the AI never saw? If not, the design isn't done.</p>
+      <p style="font-size: 14px; font-weight: 600; margin: 6px 0;">The proof test</p>
+      <p style="font-size: 12px; line-height: 1.55; color: var(--text-secondary); margin: 0;">Every capability has to pass this test before it earns the wallet: <em>can the learner do this without AI, in a real context the AI hasn't seen?</em> If not, the design isn't done.</p>
     </div>
   </div>
 </section>
@@ -423,79 +423,88 @@
 <!-- ============================================================ -->
 
 <h3 id="surface-model" style="margin-top: 0;">Surface model — four parts</h3>
-<p style="font-size: 13px; color: var(--text-secondary); margin-top: 0;">Each part is defined by what it does, not where it sits.</p>
+<p style="font-size: 13px; color: var(--text-secondary); margin-top: 0;">The screen has four roles. Each is named by the job it does.</p>
 
 <div class="grid-2">
   <div class="card highlight" style="background: var(--accent); color: white; border-color: var(--accent);">
     <div style="opacity:.85; font-size:10px; text-transform:uppercase; letter-spacing:.08em; font-weight:600;">SPINE</div>
     <div style="font-size:16px; font-weight:600; margin: 6px 0 8px;">Chat with Helix</div>
-    <div style="font-size:12px; line-height:1.5; opacity:.92;">Always present. Always one tap away. The thread that carries continuity across sittings, devices, agents. Single voice across all agents.</div>
+    <div style="font-size:12px; line-height:1.5; opacity:.92;">The main UI — a continuous chat thread that carries everything across sittings and devices. All five agents speak through this one voice. Lessons render inside the thread, not on separate pages.</div>
   </div>
   <div class="card">
     <div class="label">STAGE</div>
     <div style="font-size:16px; font-weight:600; margin: 6px 0 8px;">The current task</div>
-    <div style="font-size:12px; line-height:1.5;">Foreground. Shape-shifts by moment: lesson · mastery check · artifact editor · wrap-up · destination view. One primary task at a time. Widgets (videos, graphs) get the stage.</div>
+    <div style="font-size:12px; line-height:1.5;">Whatever the learner is working on right now — a video, a reading, a coached production, an assessment. Appears inside the chat thread or expands into a wider canvas. <strong>One primary task at a time.</strong></div>
   </div>
   <div class="card" style="background: var(--bg-tertiary);">
     <div class="label">AMBIENT</div>
-    <div style="font-size:16px; font-weight:600; margin: 6px 0 8px;">Peripheral signal</div>
-    <div style="font-size:12px; line-height:1.5;">Quiet, glanceable, summonable. Dashboard-style tiers: Tier 1 always-visible · Tier 2 summonable · Tier 3 inline narration in Helix's voice.</div>
+    <div style="font-size:16px; font-weight:600; margin: 6px 0 8px;">Orientation strip</div>
+    <div style="font-size:12px; line-height:1.5;">Persistent, low-key UI that tells the learner where they are without interrupting them — the <strong>status line</strong> below the composer (capability · time · AI mode), the <strong>orientation block</strong> on arrival, and progress glances on lesson cards.</div>
   </div>
   <div class="card" style="background: var(--bg-tertiary); border-color: var(--accent); border-style: dashed;">
-    <div class="label" style="color: var(--accent);">REPAIR</div>
-    <div style="font-size:16px; font-weight:600; margin: 6px 0 8px;">Always-on affordances</div>
-    <div style="font-size:12px; line-height:1.5;">Interrupt, redirect, undo. The chat input is the primary repair channel. Surfaced chips supplement it where typing would be high-friction.</div>
+    <div class="label" style="color: var(--accent);">FOLLOW-UPS</div>
+    <div style="font-size:16px; font-weight:600; margin: 6px 0 8px;">Inline actions</div>
+    <div style="font-size:12px; line-height:1.5;">Chips, options, and "I know this / Too hard" affordances that <strong>anchor to the message or widget they belong to</strong> — never to a global toolbar. The composer is always free-form for anything else.</div>
   </div>
 </div>
 
-<p class="annotation" style="margin-top: 8px;"><strong>How agents map to parts:</strong> Onboarding + Companion speak through the spine. Path/Session Planner emit to ambient and stage. Lesson Runtimes render to stage. Companion routes repair.</p>
+<p class="annotation" style="margin-top: 12px;"><strong>How agents map to parts:</strong> Onboarding + Learning Companion speak through the spine. Path / Session Planners emit to the orientation strip and stage. Lesson Runtimes render to stage. The Companion routes follow-up signals.</p>
 
 <!-- ============================================================ -->
 <!-- STAGE SHAPES                                                  -->
 <!-- ============================================================ -->
 
 <h3 id="stage-shapes" style="margin-top: 40px;">Stage spatial shapes</h3>
-<p style="font-size: 13px; color: var(--text-secondary); margin-top: 0;">Three snap-default modes for any widget on the stage.</p>
+<p style="font-size: 13px; color: var(--text-secondary); margin-top: 0;">Lessons (videos, readings, productions) can take three shapes. The shape tracks how much focus the task needs.</p>
 
 <div class="grid-3" style="margin-top: 12px;">
   <div class="card">
-    <h4>PIP / pinned</h4>
+    <h4>Inline / PIP</h4>
     <div style="background: var(--bg-tertiary); border-radius: 6px; height: 90px; position: relative; padding: 8px; font-size: 10px; color: var(--text-secondary);">
       chat thread
       <div style="position:absolute; bottom:8px; right:8px; background:var(--accent); border-radius:4px; width:40px; height:26px; display:flex; align-items:center; justify-content:center; color:white; font-size:9px;">▶</div>
     </div>
-    <p class="annotation">Chat is the room; widget snaps to corner; drag-relocatable. Default when chat is the primary task.</p>
+    <p class="annotation"><strong>Chat is the room; the lesson plays inside it.</strong> Default state. If the learner scrolls, the widget pins to a draggable corner (PIP) so audio continues.</p>
   </div>
   <div class="card">
-    <h4>Side-by-side canvas</h4>
+    <h4>Side-by-side</h4>
     <div style="background: var(--bg-tertiary); border-radius: 6px; height: 90px; display: flex; gap: 6px; padding: 8px;">
       <div style="background: var(--bg-secondary); flex: 1; border-radius: 4px; display: flex; align-items: center; justify-content: center; font-size: 10px; color: var(--text-secondary);">chat</div>
       <div style="background: var(--accent); flex: 1.5; border-radius: 4px; display: flex; align-items: center; justify-content: center; font-size: 10px; color: white;">▶ widget</div>
     </div>
-    <p class="annotation">IDE-like split. Drag the divider. Default for lesson playing.</p>
+    <p class="annotation"><strong>Learner explicitly expanded the lesson</strong> via ⇥ — they want it to be the current task. The widget panel gets the wider share; chat narrows but stays usable for asking questions.</p>
   </div>
   <div class="card">
     <h4>Fullscreen</h4>
     <div style="background: var(--accent); border-radius: 6px; height: 90px; position: relative; display: flex; align-items: center; justify-content: center; color: white; font-size: 11px;">
       ▶ widget · fullscreen
-      <div style="position:absolute; bottom:8px; right:8px; background:white; color:var(--accent); border-radius:50%; width:24px; height:24px; display:flex; align-items:center; justify-content:center; font-size:11px;">●</div>
+      <div style="position:absolute; top:8px; left:8px; background:white; color:var(--accent); border-radius:4px; padding: 2px 6px; font-size:9px; font-weight:600;">← Back</div>
     </div>
-    <p class="annotation">Heavy artifacts (long lecture, assessment). Helix demotes to a return-handle. One primary task. Chat one tap away.</p>
+    <p class="annotation"><strong>AI recedes; the lesson takes the foreground.</strong> A simple <strong>← Back</strong> button (top-left) returns to chat. For deep watching, long readings, or assessments — anywhere distraction would hurt.</p>
   </div>
 </div>
 
-<p class="annotation" style="margin-top: 12px;"><strong>Mobile:</strong> PIP → floating mini · side-by-side → swipe-between · fullscreen → fullscreen. <strong>Multi-artifact lessons</strong>: primary widget on stage + one companion (transcript / graph) as tabs.</p>
+<h4 style="margin-top: 20px;">Side-by-side rules</h4>
+<ul style="font-size: 12px; line-height: 1.6; margin: 4px 0 0; padding-left: 18px;">
+  <li><strong>Chat stays usable.</strong> The learner can ask questions about what they're seeing without leaving the lesson.</li>
+  <li><strong>Lesson dominates.</strong> When the learner explicitly expanded the widget, it gets the wider share of the canvas (lesson : chat = ~60 : 40 or wider).</li>
+  <li><strong>Inline reference stays put.</strong> Where the widget used to sit in chat, leave a small "↗ playing in side panel" card so the learner's mental map of "this lesson is part of this conversation moment" is preserved.</li>
+  <li><strong>Companions (transcript, graphs) live inside the lesson panel</strong> as tabs — never in chat.</li>
+  <li><strong>One open at a time.</strong> Only one widget can occupy side-by-side; opening another collapses the first to inline.</li>
+</ul>
+
+<p class="annotation" style="margin-top: 12px;"><strong>Mobile:</strong> Inline → floating mini · side-by-side → swipe-between · fullscreen → fullscreen.</p>
 
 <!-- ============================================================ -->
 <!-- WALLET HIERARCHY                                              -->
 <!-- ============================================================ -->
 
-<h3 id="wallet-hierarchy" style="margin-top: 40px;">Wallet &amp; Learning Record hierarchy</h3>
-<p style="font-size: 13px; color: var(--text-secondary); margin-top: 0;">Single surface, two layers — verified capabilities (public by consent) + substrate of attempts/artifacts (private by default).</p>
+<h3 id="wallet-hierarchy" style="margin-top: 40px;">Wallet &amp; Learning Record</h3>
+<p style="font-size: 13px; color: var(--text-secondary); margin-top: 0;">All activities are captured — just at different altitudes. <strong>Verified capabilities</strong> are surfaced as the headline; <strong>everything else</strong> (attempts, hints, completions, session artifacts) lives in the Learning Record underneath, drillable from any capability.</p>
 
-<div class="grid-2">
+<div class="grid-2" style="margin-top: 14px;">
   <div>
-    <h4>Layer 1 · Capability Layer (public by consent)</h4>
+    <h4>Surfaced · verified capabilities</h4>
     <div class="cap-card" style="border-color: var(--success);">
       <div class="src-label">Maya · PM, Coursera</div>
       <p class="stmt">✓ Can take a PM concept from idea to shareable prototype with AI tools</p>
@@ -506,19 +515,19 @@
         <button>Share</button>
       </div>
     </div>
-    <p class="annotation">Inclusion: evaluator + date + capability statement + artifact / evidence. Today only behavioral assessment qualifies.</p>
+    <p class="annotation">What the learner can prove. Public by consent. Earned via behavioral assessment for MVP.</p>
   </div>
   <div>
-    <h4>Layer 2 · Learning Record (private by default)</h4>
+    <h4>Underneath · Learning Record</h4>
     <div style="background: var(--bg-secondary); border: 1px solid var(--border); border-radius: 8px; padding: 12px;">
       <p style="font-size: 12px; margin: 0 0 6px;"><strong>Task:</strong> plan.md authoring</p>
       <p style="font-size: 11px; color: var(--text-secondary); margin: 2px 0;">Attempt 3 of 3 · verified · 2026-05-14 09:42</p>
       <p style="font-size: 11px; color: var(--text-secondary); margin: 2px 0;">Rubric v1.2 · 5/5 criteria passed</p>
       <p style="font-size: 11px; color: var(--text-secondary); margin: 2px 0;">Hints used: 1 ("name what's deferred")</p>
+      <p style="font-size: 11px; color: var(--text-secondary); margin: 2px 0;"><strong>Session artifact:</strong> 2026-06-15 wrap-up</p>
       <p style="font-size: 11px; color: var(--text-secondary); margin: 2px 0;"><strong>Artifact:</strong> plan.md (full content stored)</p>
-      <p style="font-size: 11px; color: var(--text-secondary); margin: 2px 0;"><strong>Repo:</strong> github.com/.../inbox-triage @ a3f9c21</p>
     </div>
-    <p class="annotation">Substrate of credibility. Every attempt, artifact, hint, rubric run, timestamp. Drillable from a shared capability with learner consent.</p>
+    <p class="annotation">Everything else — every attempt, hint, completion, session-landing artifact. Private by default. Drillable from a capability with consent.</p>
   </div>
 </div>
 
@@ -558,50 +567,61 @@
         <div class="moment-wireframe">
 
 <div class="mockup">
-  <div class="mockup-header">First-time arrival · Console-style centered · No top-left logo</div>
+  <div class="mockup-header">First-time arrival · orientation block + composer + discovery</div>
   <div class="mockup-body" style="padding: 0; min-height: 640px; display: flex; flex-direction: column;">
 
-    <!-- centered content: question + composer, vertically centered -->
-    <div style="flex: 1; display: flex; flex-direction: column; justify-content: center; align-items: center; padding: 56px 32px 24px;">
-      <h3 style="font-size: 28px; font-weight: 600; margin: 0 0 12px; letter-spacing: -.02em; text-align: center; max-width: 580px;">What do you want to be able to do?</h3>
-      <p style="font-size: 14px; color: var(--text-secondary); margin: 0 0 28px; text-align: center; max-width: 540px; line-height: 1.55;">We'll build your profile for this together — what you're aiming for, where you're starting, how you think. You'll see it, you can edit it, and it updates as you learn.</p>
+    <!-- centered stack: orientation block + composer + discovery, all sharing same max-width -->
+    <div style="flex: 1; padding: 56px 32px 28px; display: flex; flex-direction: column; align-items: center;">
 
       <div style="width: 100%; max-width: 620px;">
-        <div class="composer" style="padding: 14px 16px;">
-          <input type="text" placeholder="Type here…" style="flex: 1; font-size: 14px;" disabled>
+
+        <!-- Orientation block — Claude-Code style header with avatar + name + role + status, then content rows -->
+        <div style="display: flex; align-items: flex-start; gap: 14px; margin-bottom: 28px;">
+          <div style="flex-shrink: 0; width: 44px; height: 44px; border-radius: 10px; background: linear-gradient(135deg, var(--accent), #4d9fff); display: flex; align-items: center; justify-content: center; color: white; font-size: 18px; font-weight: 600;">M</div>
+          <div style="flex: 1; min-width: 0;">
+            <p style="font-size: 14px; font-weight: 600; margin: 0;">Maya Chen <span style="color: var(--text-tertiary); font-weight: 400;">· PM, Coursera</span></p>
+            <p style="font-size: 12px; color: var(--text-secondary); margin: 2px 0 12px;">No pathway yet · let's start building one</p>
+            <p style="font-size: 22px; font-weight: 600; letter-spacing: -.015em; margin: 0 0 6px;">What do you want to be able to do?</p>
+            <p style="font-size: 13px; color: var(--text-secondary); margin: 0; line-height: 1.55;">Tell me in your own words — a few words or a paragraph. I'll build a pathway from it, and you'll be able to edit and refine it as we go.</p>
+          </div>
+        </div>
+
+        <!-- Composer — same max width as orientation block -->
+        <div class="composer" style="padding: 14px 16px; margin-bottom: 28px;">
+          <input type="text" placeholder="e.g., I want to learn how to write evals for our chat feature" style="flex: 1; font-size: 13px;" disabled>
           <button>→</button>
         </div>
-      </div>
-    </div>
 
-    <!-- discovery carousel BELOW (Console-style) -->
-    <div style="padding: 24px 32px 28px;">
-      <div style="max-width: 800px; margin: 0 auto;">
-        <div style="display: flex; gap: 18px; align-items: center; margin-bottom: 14px;">
-          <button style="background: none; border: none; padding: 4px 0; font-size: 12px; color: var(--text-secondary); cursor: pointer;">Category</button>
-          <button style="background: none; border: none; padding: 4px 0; font-size: 12px; color: var(--text-secondary); cursor: pointer;">Team</button>
-          <button style="background: var(--accent); color: white; border: none; padding: 4px 14px; font-size: 12px; border-radius: 12px; cursor: pointer; font-weight: 500;">Featured</button>
-          <span style="margin-left: auto; font-size: 11px; color: var(--accent);">View all →</span>
+        <!-- Discovery carousel — same max width -->
+        <div>
+          <div style="display: flex; gap: 18px; align-items: center; margin-bottom: 14px;">
+            <button style="background: none; border: none; padding: 4px 0; font-size: 12px; color: var(--text-secondary); cursor: pointer;">Category</button>
+            <button style="background: none; border: none; padding: 4px 0; font-size: 12px; color: var(--text-secondary); cursor: pointer;">Team</button>
+            <button style="background: var(--accent); color: white; border: none; padding: 4px 14px; font-size: 12px; border-radius: 12px; cursor: pointer; font-weight: 500;">Featured</button>
+            <span style="margin-left: auto; font-size: 11px; color: var(--accent);">View all →</span>
+          </div>
+
+          <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px;">
+            <div class="cap-card" style="padding: 12px;">
+              <div style="background: linear-gradient(135deg, var(--bg-tertiary), #d0d0d5); height: 64px; border-radius: 7px; margin-bottom: 10px;"></div>
+              <p style="font-size: 13px; margin: 0 0 4px; font-weight: 600; line-height: 1.35;">Write an eval for an LLM feature</p>
+              <p style="font-size: 11px; color: var(--text-secondary); margin: 0;">DeepLearning.AI · 2 capabilities</p>
+            </div>
+            <div class="cap-card" style="padding: 12px;">
+              <div style="background: linear-gradient(135deg, var(--bg-tertiary), #d0d0d5); height: 64px; border-radius: 7px; margin-bottom: 10px;"></div>
+              <p style="font-size: 13px; margin: 0 0 4px; font-weight: 600; line-height: 1.35;">Run a structured experiment</p>
+              <p style="font-size: 11px; color: var(--text-secondary); margin: 0;">Reforge · 2 capabilities</p>
+            </div>
+            <div class="cap-card" style="padding: 12px;">
+              <div style="background: linear-gradient(135deg, var(--bg-tertiary), #d0d0d5); height: 64px; border-radius: 7px; margin-bottom: 10px;"></div>
+              <p style="font-size: 13px; margin: 0 0 4px; font-weight: 600; line-height: 1.35;">Sharpen prompts for reliable output</p>
+              <p style="font-size: 11px; color: var(--text-secondary); margin: 0;">Anthropic · 3 capabilities</p>
+            </div>
+          </div>
         </div>
 
-        <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px;">
-          <div class="cap-card" style="padding: 12px;">
-            <div style="background: linear-gradient(135deg, var(--bg-tertiary), #d0d0d5); height: 64px; border-radius: 7px; margin-bottom: 10px;"></div>
-            <p style="font-size: 13px; margin: 0 0 4px; font-weight: 600; line-height: 1.35;">Write an eval for an LLM feature</p>
-            <p style="font-size: 11px; color: var(--text-secondary); margin: 0;">DeepLearning.AI · 2 verifications</p>
-          </div>
-          <div class="cap-card" style="padding: 12px;">
-            <div style="background: linear-gradient(135deg, var(--bg-tertiary), #d0d0d5); height: 64px; border-radius: 7px; margin-bottom: 10px;"></div>
-            <p style="font-size: 13px; margin: 0 0 4px; font-weight: 600; line-height: 1.35;">Run a structured experiment</p>
-            <p style="font-size: 11px; color: var(--text-secondary); margin: 0;">Reforge · 2 verifications</p>
-          </div>
-          <div class="cap-card" style="padding: 12px;">
-            <div style="background: linear-gradient(135deg, var(--bg-tertiary), #d0d0d5); height: 64px; border-radius: 7px; margin-bottom: 10px;"></div>
-            <p style="font-size: 13px; margin: 0 0 4px; font-weight: 600; line-height: 1.35;">Sharpen prompts for reliable output</p>
-            <p style="font-size: 11px; color: var(--text-secondary); margin: 0;">Anthropic · 3 verifications</p>
-          </div>
-        </div>
       </div>
+
     </div>
 
   </div>
@@ -611,24 +631,22 @@
         <div class="moment-desc">
           <p class="moment-id">Moment 1 · <span class="status confirmed">confirmed</span></p>
           <h3 class="moment-title">Arrival</h3>
-          <p class="moment-lede">First-time learners land on a discovery surface; returning learners see a pathway snapshot. Same chat-room shape; different content.</p>
+          <p class="moment-lede">Both new and returning learners get the <strong>same orientation block shape</strong> — just with different content rows. Below it: composer + discovery carousel, all sharing the same max-width column.</p>
 
           <h4>Design intent</h4>
-          <p>Not a cold call. Centered composer with a single open question; curated cards below as easy entry points, not hero blocks.</p>
+          <p>The orientation block sets identity + context before the learner does anything — like Claude Code's session header. <strong>Same shape for new + returning</strong>; content rows change to reflect state.</p>
 
           <h4>Key components</h4>
           <ul>
-            <li><strong>Time-contextual heading</strong> — atmospheric line + the question. Shifts by time of day ("Late night thinking…", "Morning, ready to think?").</li>
-            <li><strong>Composer</strong> — primary action; placeholder also shifts by time. → button submits.</li>
-            <li><strong>Discovery carousel</strong> — Category / Team / Featured tabs above three curated lesson cards.</li>
-            <li><strong>Canonical lesson card</strong> — modality visual + title + author branding (DeepLearning.AI · Reforge · Anthropic). Same shape used everywhere.</li>
+            <li><strong>Orientation block · user identity</strong> — avatar + name + role (e.g., "Maya Chen · PM, Coursera"). Drawn from the learner's profile, not Helix's voice.</li>
+            <li><strong>Orientation block · status row</strong> — "No pathway yet · let's start building one" for new users; capability + progress for returning.</li>
+            <li><strong>Orientation block · content rows</strong> — for new users: the open question + a guidance sentence about how the pathway will work. For returning: capability orientation + last-session continuation.</li>
+            <li><strong>Composer</strong> — same max-width as the orientation block; placeholder gives a concrete example ("I want to learn how to write evals…"), not generic "Type here…".</li>
+            <li><strong>Discovery carousel</strong> — Category / Team / Featured tabs + three lesson cards.</li>
           </ul>
 
-          <h4>What's NOT here</h4>
-          <ul>
-            <li>No top-left Helix logo (lives in the app's left rail).</li>
-            <li>No name greeting in MVP — Helix names itself, not the learner.</li>
-          </ul>
+          <h4>Shared max-width</h4>
+          <p>Orientation block, composer, and discovery carousel all share the same <code>~620px</code> column. Nothing spans full window-edge.</p>
         </div>
       </div>
     </div>
@@ -639,69 +657,74 @@
         <div class="moment-wireframe">
 
 <div class="mockup">
-  <div class="mockup-header">Returning · Orientation block · Lesson card with visual · Composer · Status line</div>
+  <div class="mockup-header">Returning · same orientation block shape · different content rows</div>
   <div class="mockup-body" style="padding: 0; min-height: 640px; display: flex; flex-direction: column;">
 
-    <!-- substantial centered orientation block with snapshot — no top-left logo -->
-    <div style="display: flex; justify-content: center; padding: 48px 32px 32px;">
-      <div style="display: flex; align-items: center; gap: 20px; max-width: 620px;">
-        <!-- Helix mark (inside the orientation block, not top-left) -->
-        <div style="flex-shrink: 0; width: 64px; height: 64px; border-radius: 14px; background: linear-gradient(135deg, var(--accent), #4d9fff); display: flex; align-items: center; justify-content: center; color: white; font-size: 24px; font-weight: 600; letter-spacing: -.02em;">H</div>
-        <div>
-          <p style="font-size: 11px; color: var(--text-secondary); text-transform: uppercase; letter-spacing: .08em; margin: 0 0 4px; font-weight: 600;">You're working toward</p>
-          <p style="font-size: 17px; font-weight: 600; margin: 0 0 8px; letter-spacing: -.01em;">Can write an eval for an LLM feature</p>
-          <div style="display: flex; align-items: center; gap: 10px; font-size: 12px; color: var(--text-secondary);">
-            <span style="display: inline-flex; gap: 3px;">
-              <span style="width: 9px; height: 9px; background: var(--success); border-radius: 50%;"></span>
-              <span style="width: 9px; height: 9px; background: var(--success); border-radius: 50%;"></span>
-              <span style="width: 9px; height: 9px; background: var(--success); border-radius: 50%;"></span>
-              <span style="width: 9px; height: 9px; background: transparent; border-radius: 50%; border: 1.5px solid var(--border);"></span>
-              <span style="width: 9px; height: 9px; background: transparent; border-radius: 50%; border: 1.5px solid var(--border);"></span>
-              <span style="width: 9px; height: 9px; background: transparent; border-radius: 50%; border: 1.5px solid var(--border);"></span>
-            </span>
-            <span><strong style="color: var(--text-primary);">3</strong> verified · <strong style="color: var(--text-primary);">3</strong> in progress</span>
-            <span style="color: var(--border);">·</span>
-            <span>Last: framed what evals measure</span>
+    <!-- shared max-width column for orientation, content, composer -->
+    <div style="padding: 56px 32px 24px; display: flex; flex-direction: column; align-items: center; flex: 1;">
+
+      <div style="width: 100%; max-width: 620px; display: flex; flex-direction: column; flex: 1;">
+
+        <!-- Orientation block — SAME shape as State A, different content rows -->
+        <div style="display: flex; align-items: flex-start; gap: 14px; margin-bottom: 28px;">
+          <div style="flex-shrink: 0; width: 44px; height: 44px; border-radius: 10px; background: linear-gradient(135deg, var(--accent), #4d9fff); display: flex; align-items: center; justify-content: center; color: white; font-size: 18px; font-weight: 600;">M</div>
+          <div style="flex: 1; min-width: 0;">
+            <p style="font-size: 14px; font-weight: 600; margin: 0;">Maya Chen <span style="color: var(--text-tertiary); font-weight: 400;">· PM, Coursera</span></p>
+            <p style="font-size: 12px; color: var(--text-secondary); margin: 2px 0 12px;">Active pathway · Building eval skills · last sat 2 days ago</p>
+            <p style="font-size: 18px; font-weight: 600; letter-spacing: -.01em; margin: 0 0 6px;">You're working toward · Can write an eval for an LLM feature</p>
+            <div style="display: flex; align-items: center; gap: 10px; font-size: 12px; color: var(--text-secondary); margin-bottom: 8px;">
+              <span style="display: inline-flex; gap: 3px;">
+                <span style="width: 9px; height: 9px; background: var(--success); border-radius: 50%;"></span>
+                <span style="width: 9px; height: 9px; background: var(--success); border-radius: 50%;"></span>
+                <span style="width: 9px; height: 9px; background: var(--success); border-radius: 50%;"></span>
+                <span style="width: 9px; height: 9px; background: transparent; border-radius: 50%; border: 1.5px solid var(--border);"></span>
+                <span style="width: 9px; height: 9px; background: transparent; border-radius: 50%; border: 1.5px solid var(--border);"></span>
+                <span style="width: 9px; height: 9px; background: transparent; border-radius: 50%; border: 1.5px solid var(--border);"></span>
+              </span>
+              <span><strong style="color: var(--text-primary);">3 of 6</strong> done</span>
+              <span style="color: var(--border);">·</span>
+              <span>Last: framed what evals measure</span>
+            </div>
+            <!-- pathway file affordance -->
+            <button style="background: var(--bg-secondary); border: 1px solid var(--border); border-radius: 6px; padding: 5px 10px; font-size: 11px; color: var(--text-secondary); cursor: pointer; display: inline-flex; align-items: center; gap: 5px;">
+              <span style="color: var(--accent);">📄</span> Open pathway file <span style="color: var(--text-tertiary); margin-left: 2px;">⤢</span>
+            </button>
           </div>
         </div>
-      </div>
-    </div>
 
-    <!-- empty thread area — quiet -->
-    <div style="flex: 1;"></div>
+        <div style="flex: 1;"></div>
 
-    <!-- above composer: substantial next-lesson card with thumbnail + AUTHOR BRANDING -->
-    <div style="padding: 0 24px 0;">
-      <div style="background: #1a1a1f; color: white; border-radius: 14px; padding: 12px; display: flex; align-items: center; gap: 14px;">
-        <!-- video thumbnail with play button -->
-        <div style="flex-shrink: 0; width: 96px; height: 56px; border-radius: 8px; background: linear-gradient(135deg, #2a2a30, #404048); position: relative; display: flex; align-items: center; justify-content: center; overflow: hidden;">
-          <div style="position: absolute; inset: 0; background-image: linear-gradient(0deg, rgba(0,0,0,.4) 0%, transparent 50%);"></div>
-          <span style="position: relative; color: white; font-size: 18px; line-height: 0;">▶</span>
+        <!-- next-lesson card -->
+        <div style="background: #1a1a1f; color: white; border-radius: 14px; padding: 12px; display: flex; align-items: center; gap: 14px; margin-bottom: 12px;">
+          <div style="flex-shrink: 0; width: 96px; height: 56px; border-radius: 8px; background: linear-gradient(135deg, #2a2a30, #404048); position: relative; display: flex; align-items: center; justify-content: center; overflow: hidden;">
+            <div style="position: absolute; inset: 0; background-image: linear-gradient(0deg, rgba(0,0,0,.4) 0%, transparent 50%);"></div>
+            <span style="position: relative; color: white; font-size: 18px; line-height: 0;">▶</span>
+          </div>
+          <div style="flex: 1; min-width: 0;">
+            <p style="font-size: 10px; color: rgba(255,255,255,.55); margin: 0 0 3px; text-transform: uppercase; letter-spacing: .06em; font-weight: 600;">Next lesson · ~10 min</p>
+            <p style="font-size: 15px; font-weight: 600; margin: 0 0 2px; line-height: 1.35;">Build one with me</p>
+            <p style="font-size: 11px; color: rgba(255,255,255,.55); margin: 0;">DeepLearning.AI · Coursera</p>
+          </div>
+          <button class="primary" style="padding: 9px 18px; font-size: 13px; flex-shrink: 0; background: white; color: #1a1a1f; border-color: white;">Continue →</button>
         </div>
-        <div style="flex: 1; min-width: 0;">
-          <p style="font-size: 10px; color: rgba(255,255,255,.55); margin: 0 0 3px; text-transform: uppercase; letter-spacing: .06em; font-weight: 600;">Next lesson · ~10 min</p>
-          <p style="font-size: 15px; font-weight: 600; margin: 0 0 2px; line-height: 1.35;">Build one with me</p>
-          <p style="font-size: 11px; color: rgba(255,255,255,.55); margin: 0;">DeepLearning.AI · Coursera</p>
+
+        <!-- composer (same column width) -->
+        <div class="composer">
+          <input type="text" placeholder="Tell me anything…" style="flex: 1; font-size: 14px;" disabled>
+          <button>→</button>
         </div>
-        <button class="primary" style="padding: 9px 18px; font-size: 13px; flex-shrink: 0; background: white; color: #1a1a1f; border-color: white;">Continue →</button>
-      </div>
-    </div>
 
-    <!-- composer -->
-    <div style="padding: 12px 24px 0;">
-      <div class="composer">
-        <input type="text" placeholder="Tell me anything…" style="flex: 1; font-size: 14px;" disabled>
-        <button>→</button>
-      </div>
-    </div>
+        <!-- status line below composer (same column width) -->
+        <div style="padding: 10px 0 0; display: flex; gap: 14px; font-size: 11px; color: var(--text-secondary); align-items: center;">
+          <span style="cursor: pointer;"><span style="color: var(--text-tertiary);">on:</span> <span style="color: var(--text-primary);">Can write an eval for an LLM feature</span> <span style="color: var(--text-tertiary); margin-left: 2px;">⤢</span></span>
+          <span style="color: var(--border);">·</span>
+          <span style="cursor: pointer;"><span style="color: var(--text-tertiary);">⏱</span> <span style="color: var(--text-primary);">set time</span></span>
+          <span style="color: var(--border);">·</span>
+          <span style="cursor: pointer;" title="Toggle AI mode"><span style="color: var(--text-tertiary);">mode:</span> <span style="color: var(--text-primary);">on my own</span> <span style="color: var(--text-tertiary); margin-left: 2px;">⇄</span></span>
+        </div>
 
-    <!-- status line below composer -->
-    <div style="padding: 10px 24px 16px; display: flex; gap: 14px; font-size: 11px; color: var(--text-secondary); align-items: center;">
-      <span style="cursor: pointer;"><span style="color: var(--text-tertiary);">on:</span> <span style="color: var(--text-primary);">Can write an eval for an LLM feature</span> <span style="color: var(--text-tertiary); margin-left: 2px;">⤢</span></span>
-      <span style="color: var(--border);">·</span>
-      <span style="cursor: pointer;"><span style="color: var(--text-tertiary);">⏱</span> <span style="color: var(--text-primary);">set time</span></span>
-      <span style="color: var(--border);">·</span>
-      <span style="cursor: pointer;" title="Toggle AI mode"><span style="color: var(--text-tertiary);">mode:</span> <span style="color: var(--text-primary);">on my own</span> <span style="color: var(--text-tertiary); margin-left: 2px;">⇄</span></span>
+      </div>
+
     </div>
 
   </div>
@@ -710,23 +733,19 @@
         </div>
         <div class="moment-desc">
           <h4>Design intent</h4>
-          <p>Pathway is a permanent feature visible from the second visit on. Snapshot orients; next-lesson card primes Continue; status line carries the durable controls.</p>
+          <p>Same orientation block as new users — just with different rows. Avatar + name + role on top; status row shows pathway state instead of "no pathway yet"; content rows show capability + progress + last activity.</p>
 
           <h4>Key components</h4>
           <ul>
-            <li><strong>Orientation block</strong> — Helix mark + "You're working toward: [capability]" + progress dots + "Last: …" continuation hint.</li>
-            <li><strong>Next-lesson card</strong> — modality visual (video thumbnail here) + author branding + Continue. Same canonical lesson-card pattern as arrival.</li>
-            <li><strong>Composer</strong> — always visible; placeholder = "Tell me anything…"</li>
-            <li><strong>Status line (below composer)</strong> — pathway (clickable to expand) · timebox · AI mode. The durable orientation home during active learning.</li>
+            <li><strong>Orientation block</strong> — identity row stays the same. Status row changes to "Active pathway · last sat 2 days ago". Content rows show "You're working toward · [capability]" + progress dots + last-activity continuation hint.</li>
+            <li><strong>Open pathway file</strong> — small affordance below the orientation. Opens the learner's editable claude.md-style pathway file (capability target · sub-capabilities · learner preferences · adaptive notes). The pathway isn't a black box; the learner can read and edit it.</li>
+            <li><strong>Next-lesson card</strong> — modality visual + author branding + Continue.</li>
+            <li><strong>Composer</strong> — placeholder "Tell me anything…"</li>
+            <li><strong>Status line</strong> — pathway · timebox · AI mode.</li>
           </ul>
 
-          <h4>Modality matrix · lesson-card visual</h4>
-          <ul>
-            <li>Video → thumbnail + play</li>
-            <li>Reading → excerpt visual</li>
-            <li>Microlearning → chat-bubble preview</li>
-            <li>Assessment → production-task visual</li>
-          </ul>
+          <h4>The pathway is a file, not a hidden state</h4>
+          <p>The pathway widget renders an underlying editable file (capability target · capabilities + lessons · learner preferences · adaptive history). Same model as Claude Code's <code>claude.md</code> — visible to the learner, modifiable directly, AI reads it on every turn.</p>
         </div>
       </div>
     </div>
@@ -1412,11 +1431,11 @@
         <div class="moment-wireframe">
 
 <div class="mockup">
-  <div class="mockup-header">Side panel · chat narrows · transcript collapsible</div>
+  <div class="mockup-header">Side panel · lesson dominates (~60%) · chat narrows but stays usable</div>
   <div class="mockup-body" style="padding: 0; min-height: 580px; display: flex;">
 
-    <!-- chat column (narrower in side-panel mode) -->
-    <div style="flex: 1; min-width: 0; display: flex; flex-direction: column; border-right: 1px solid var(--border);">
+    <!-- chat column (narrower in side-panel mode — ~40% of canvas) -->
+    <div style="flex: 0.65; min-width: 0; display: flex; flex-direction: column; border-right: 1px solid var(--border);">
 
       <div style="flex: 1; padding: 20px 24px; display: flex; flex-direction: column; gap: 14px; overflow: auto;">
 
@@ -1460,8 +1479,8 @@
 
     </div>
 
-    <!-- side panel: video + transcript -->
-    <aside style="width: 420px; flex-shrink: 0; padding: 16px; display: flex; flex-direction: column; gap: 12px; background: var(--bg-primary);">
+    <!-- side panel: video + transcript — wider than chat (lesson dominates) -->
+    <aside style="flex: 1.35; min-width: 0; padding: 18px; display: flex; flex-direction: column; gap: 12px; background: var(--bg-primary);">
 
       <div style="display: flex; align-items: center; justify-content: space-between; padding-bottom: 4px;">
         <p style="font-size: 11px; color: var(--text-secondary); margin: 0; text-transform: uppercase; letter-spacing: .06em; font-weight: 600;">Lesson · video</p>
@@ -1517,9 +1536,19 @@
         </div>
         <div class="moment-desc">
           <h4>Design intent</h4>
-          <p>Learner taps ⇥ on the video chrome. Video moves to right panel; chat narrows. <strong>Inline reference card</strong> stays where the video was — keeps the learner's mental map "this video is part of this conversation moment."</p>
+          <p>Learner taps ⇥ on the video chrome. The lesson is now the current task — <strong>the panel takes the wider share of the canvas</strong>, chat narrows but stays usable for asking questions.</p>
+
+          <h4>Key components</h4>
+          <ul>
+            <li><strong>Side panel (lesson)</strong> — ~60% of canvas. Wider video player, transcript companion as a tab.</li>
+            <li><strong>Chat column</strong> — ~40%. Composer + status line still functional; learner can ask questions about what they're watching.</li>
+            <li><strong>Inline reference card (in chat)</strong> — sits where the video used to be. Shows "↗ playing in side panel". Preserves mental map; one-tap Bring back collapses to inline.</li>
+          </ul>
+
+          <p>Full rules in <a href="#stage-shapes" style="color: var(--accent);">Section 4 · Stage spatial shapes</a>.</p>
+
           <h4>States C &amp; D · also exist</h4>
-          <p><strong>Fullscreen</strong> · widget takes the whole canvas; chat collapses to a return-handle. Triggered by ⛶.</p>
+          <p><strong>Fullscreen</strong> · widget takes the whole canvas; ← Back returns to chat. Triggered by ⛶.</p>
           <p><strong>PIP</strong> · auto-collapse to a draggable floating mini when learner scrolls away. Audio continues.</p>
         </div>
       </div>
@@ -1655,41 +1684,32 @@
           <p style="font-size: 13px; margin: 0; padding: 10px 14px; background: var(--bg-tertiary); color: var(--text-primary); border-radius: 14px; line-height: 1.45;">measuring is about whether the behavior happens at all, looking right is about how it's presented or formatted</p>
         </div>
 
-        <!-- thinking block — Mode B (visible learner thinking) between user input and AI response -->
+        <!-- Helix feedback grounded in the answer (comes FIRST now) -->
+        <p style="font-size: 15px; line-height: 1.55; margin: 0; color: var(--text-primary);">Yes — exactly. The criterion is what you can measure without being in the loop. You've got the framing. ✓ <em style="font-style: normal; color: var(--text-secondary); font-weight: 500; font-size: 13px;">Lesson "What an eval measures" — logged to your learning record.</em></p>
+
+        <!-- "Here's what you know" block — BELOW the AI message (not between user + AI). This is metacognitive observation, not "thinking" -->
         <div style="background: var(--bg-secondary); border: 1px solid var(--border); border-radius: 10px; max-width: 540px; overflow: hidden;">
           <div style="display: flex; align-items: center; justify-content: space-between; padding: 8px 14px; background: var(--bg-tertiary); border-bottom: 1px solid var(--border);">
             <div style="display: flex; align-items: center; gap: 8px;">
               <span style="font-size: 13px;">👀</span>
-              <span style="font-size: 12px; color: var(--text-primary); font-weight: 600;">What I'm noticing</span>
+              <span style="font-size: 12px; color: var(--text-primary); font-weight: 600;">Here's what you know now</span>
             </div>
             <span style="font-size: 11px; color: var(--text-tertiary);">▾</span>
           </div>
           <div style="padding: 10px 14px;">
             <div style="display: flex; gap: 10px; align-items: flex-start; padding: 3px 0; font-size: 12px;">
               <span style="color: var(--success); flex-shrink: 0; margin-top: 2px;">✓</span>
-              <span style="color: var(--text-primary);">You're framing evals in terms of behavior, not output presentation — clean conceptual distinction.</span>
+              <span style="color: var(--text-primary);">Frame evals around <strong>behavior</strong>, not output presentation</span>
             </div>
             <div style="display: flex; gap: 10px; align-items: flex-start; padding: 3px 0; font-size: 12px;">
               <span style="color: var(--success); flex-shrink: 0; margin-top: 2px;">✓</span>
-              <span style="color: var(--text-primary);">You used "happens at all" — points at measurability, the right instinct.</span>
+              <span style="color: var(--text-primary);">Use "happens at all" as the measurability instinct</span>
             </div>
             <div style="display: flex; gap: 10px; align-items: flex-start; padding: 3px 0; font-size: 12px;">
               <span style="color: var(--text-tertiary); flex-shrink: 0; margin-top: 2px;">○</span>
-              <span style="color: var(--text-secondary);">The criterion-design piece (what counts as "passes") will surface in the next lesson.</span>
+              <span style="color: var(--text-secondary);">Criterion design ("what counts as passes") — next lesson</span>
             </div>
-            <p style="font-size: 10px; color: var(--text-tertiary); margin: 8px 0 0; font-style: italic;">These observations land in your profile · you can edit / disagree at any time.</p>
-          </div>
-        </div>
-
-        <!-- Helix feedback grounded in the answer -->
-        <p style="font-size: 15px; line-height: 1.55; margin: 0; color: var(--text-primary);">Yes — exactly. The criterion is what you can measure without being in the loop. You've got the framing.</p>
-
-        <!-- lesson completion marker — quiet inline event -->
-        <div style="display: flex; align-items: center; gap: 10px; padding: 10px 14px; background: rgba(52,199,89,0.05); border-left: 3px solid var(--success); border-radius: 0 8px 8px 0; max-width: 580px;">
-          <span style="color: var(--success); font-size: 14px; font-weight: 700;">✓</span>
-          <div style="flex: 1;">
-            <p style="font-size: 13px; margin: 0; font-weight: 600;">What an eval measures</p>
-            <p style="font-size: 11px; color: var(--text-secondary); margin: 2px 0 0;">Logged to learning record · completed via quick check · counts toward "Understand what evals measure"</p>
+            <p style="font-size: 10px; color: var(--text-tertiary); margin: 8px 0 0; font-style: italic;">Lands in your pathway file · edit / disagree any time.</p>
           </div>
         </div>
 
@@ -1775,19 +1795,24 @@
         <div class="moment-desc">
           <p class="moment-id">Moment 6 · <span class="status draft">for review</span></p>
           <h3 class="moment-title">Lesson hand-off</h3>
-          <p class="moment-lede">Lesson-to-lesson transition lives <strong>inline</strong>, not as a Begin-card. Mode-B thinking block reflects learner's reasoning. Progress ticks up in the status line.</p>
+          <p class="moment-lede">Lesson-to-lesson transition lives <strong>inline</strong>. The "Here's what you know now" block sits <strong>below the AI message</strong> (this is not a thinking pattern — this is the learner's takeaway). Lesson completion is folded into the AI message; no separate completion-marker block. Progress ticks up in the status line.</p>
 
           <h4>Design intent</h4>
-          <p>Conversation is the room. The next lesson is the next event in the thread, not a page transition.</p>
+          <p>Conversation is the room. The block below the AI message names what the learner can now do — it's metacognition for the learner, not AI's process.</p>
+
           <h4>Sequence</h4>
           <ul>
-            <li><strong>Learner's typed answer</strong> bubble</li>
-            <li><strong>Mode-B "What I'm noticing" block</strong> · names reasoning moves the learner made; lands in profile</li>
-            <li><strong>Helix feedback</strong> grounded in the answer</li>
-            <li><strong>Completion marker</strong> · "tested, not watched" / "watched" — calibration-explicit, not celebration</li>
+            <li><strong>Learner's typed answer</strong> · bubble</li>
+            <li><strong>Helix feedback</strong> · grounded in the answer, with lesson completion folded in ("✓ Lesson 'What an eval measures' — logged"). No separate marker block.</li>
+            <li><strong>"Here's what you know now" block</strong> · sits below the AI message. Names concrete takeaways (✓ each), one open thread (○) the next lesson will address.</li>
+            <li><strong>Transition narration</strong> · "Moving on — three parts of an eval is next."</li>
             <li><strong>Brief breath</strong> · ~1-2s pause for interject</li>
             <li><strong>Next lesson loads inline</strong></li>
           </ul>
+
+          <h4>Why below, not between</h4>
+          <p>Anthropic's "thinking" pattern sits between user input and AI message because it shows AI's process. <strong>"Here's what you know now" is a different pattern</strong>: it's the AI naming what the learner has internalized — a takeaway, not a process. Belongs below the AI message it summarizes, like a footnote that travels with the response.</p>
+
           <h4>Status line ticks</h4>
           <p>"0 of 5" → "<strong>1</strong> of 5" with success-green. Quiet visual feedback. No celebration animation — reserved for wallet writes.</p>
         </div>
@@ -1901,38 +1926,38 @@
           <p style="font-size: 13px; margin: 0; padding: 10px 14px; background: var(--bg-tertiary); color: var(--text-primary); border-radius: 14px; line-height: 1.45;">define what behavior i'm trying to measure — probably "did the bot answer the actual question vs. dodge it" — then figure out how i'd score that without me reading every transcript</p>
         </div>
 
-        <!-- Mode B thinking block at session scale -->
+        <!-- Helix feedback (now comes FIRST, the noticing block sits below it — same pattern as Moment 6) -->
+        <p style="font-size: 15px; line-height: 1.55; margin: 0; color: var(--text-primary);">That's the right starting move — behavior first, then scalable scoring. You're already past the most common mistake (writing the eval as a tone judgment).</p>
+
+        <!-- "Here's what you know now" block — session scale this time (more zones than the lesson-grain version in Moment 6) -->
         <div style="background: var(--bg-secondary); border: 1px solid var(--border); border-radius: 10px; max-width: 580px; overflow: hidden;">
           <div style="display: flex; align-items: center; justify-content: space-between; padding: 10px 14px; background: var(--bg-tertiary); border-bottom: 1px solid var(--border);">
             <div style="display: flex; align-items: center; gap: 8px;">
               <span style="font-size: 13px;">👀</span>
-              <span style="font-size: 12px; color: var(--text-primary); font-weight: 600;">What I noticed this session</span>
+              <span style="font-size: 12px; color: var(--text-primary); font-weight: 600;">Here's what you know now · across this session</span>
             </div>
             <span style="font-size: 11px; color: var(--text-tertiary);">▾</span>
           </div>
           <div style="padding: 12px 14px;">
             <div style="display: flex; gap: 10px; align-items: flex-start; padding: 4px 0; font-size: 12px;">
               <span style="color: var(--success); flex-shrink: 0; margin-top: 2px;">✓</span>
-              <span style="color: var(--text-primary);">You framed evals around <strong>behavior</strong>, not output appearance — consistently, across both lessons and the wrap-up.</span>
+              <span style="color: var(--text-primary);">Frame evals around <strong>behavior</strong>, not output appearance — consistently, across both lessons + the wrap-up answer.</span>
             </div>
             <div style="display: flex; gap: 10px; align-items: flex-start; padding: 4px 0; font-size: 12px;">
               <span style="color: var(--success); flex-shrink: 0; margin-top: 2px;">✓</span>
-              <span style="color: var(--text-primary);">You're already connecting this to your <strong>concrete feature</strong> — that "did the bot dodge" framing is exactly the right kind of measurable behavior.</span>
+              <span style="color: var(--text-primary);">Connect the framing to <strong>your specific feature</strong> ("did the bot dodge" is exactly the right shape of measurable behavior).</span>
             </div>
             <div style="display: flex; gap: 10px; align-items: flex-start; padding: 4px 0; font-size: 12px;">
               <span style="color: var(--success); flex-shrink: 0; margin-top: 2px;">✓</span>
-              <span style="color: var(--text-primary);">You named the <strong>scalability gate</strong> ("without me reading every transcript") — that's the criterion-design instinct showing.</span>
+              <span style="color: var(--text-primary);">Use the <strong>scalability gate</strong> ("without me reading every transcript") — criterion-design instinct.</span>
             </div>
             <div style="display: flex; gap: 10px; align-items: flex-start; padding: 4px 0; font-size: 12px;">
               <span style="color: var(--warning); flex-shrink: 0; margin-top: 2px;">⚠</span>
-              <span style="color: var(--text-primary);"><strong>Edge cases haven't surfaced yet</strong> — what does the eval do when the bot half-answers? That's where most evals miss; we'll dig into it next time.</span>
+              <span style="color: var(--text-primary);"><strong>Edge cases haven't surfaced yet</strong> — what the eval does when the bot half-answers. Next session shaped around that.</span>
             </div>
-            <p style="font-size: 11px; color: var(--text-tertiary); margin: 10px 0 0; font-style: italic;">These land in your profile · you can edit / disagree at any time.</p>
+            <p style="font-size: 11px; color: var(--text-tertiary); margin: 10px 0 0; font-style: italic;">Lands in your pathway file · edit / disagree any time.</p>
           </div>
         </div>
-
-        <!-- Helix feedback grounded -->
-        <p style="font-size: 15px; line-height: 1.55; margin: 0; color: var(--text-primary);">That's the right starting move — behavior first, then scalable scoring. You're already past the most common mistake (writing the eval as a tone judgment).</p>
 
         <!-- session-landing artifact (renderInteraction) -->
         <div style="background: var(--bg-secondary); border: 1px solid var(--border); border-radius: 12px; padding: 16px 18px; max-width: 580px;">
@@ -2011,8 +2036,16 @@
 
         </div>
 
-        <!-- soft close narration -->
-        <p style="font-size: 15px; line-height: 1.55; margin: 0; color: var(--text-primary);">Solid session. I'll be here when you're ready for more.</p>
+        <!-- soft close narration with action items -->
+        <p style="font-size: 15px; line-height: 1.55; margin: 0; color: var(--text-primary);">Solid session. The artifact above is saved to your learning record — come back anytime. Where to next?</p>
+
+        <!-- action chips · what to do now that the session has wrapped -->
+        <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+          <button style="padding: 7px 14px; font-size: 13px; border: 1px solid var(--accent); background: var(--accent); color: white; border-radius: 16px; cursor: pointer; font-weight: 500;">Continue next lesson</button>
+          <button style="padding: 7px 14px; font-size: 13px; border: 1px solid var(--border); border-radius: 16px; background: var(--bg-secondary); cursor: pointer;">Take a break · back home</button>
+          <button style="padding: 7px 14px; font-size: 13px; border: 1px solid var(--border); border-radius: 16px; background: var(--bg-secondary); cursor: pointer;">Browse other pathways</button>
+          <button style="padding: 7px 14px; font-size: 13px; border: 1px solid var(--border); border-radius: 16px; background: var(--bg-secondary); cursor: pointer;">Open my wallet</button>
+        </div>
 
       </div>
 
@@ -2041,16 +2074,21 @@
         </div>
         <div class="moment-desc">
           <h4>Transfer-oriented retrieval</h4>
-          <p>Not "what did you learn?" but "what would you do tomorrow, in your real context?" — North Star in miniature.</p>
-          <h4>Session-landing artifact · four zones</h4>
+          <p>Not "what did you learn?" but "what would you do tomorrow, in your real context?" — the proof test in miniature.</p>
+
+          <h4>Two patterns at play here</h4>
           <ul>
-            <li><strong>Capability progress</strong> — still in progress, no wallet write here</li>
-            <li><strong>This session</strong> — lessons with "tested/watched/read" tags</li>
-            <li><strong>What you can now do</strong> — concrete claims, for this pathway</li>
-            <li><strong>Still open</strong> — gaps next session is shaped around</li>
+            <li><strong>"Here's what you know now" block</strong> — sits below the AI message. Same pattern as Moment 6, but session-scaled: more zones, observes patterns across the sitting, includes one open thread (⚠) that frames next session.</li>
+            <li><strong>Session-landing artifact</strong> — the durable record block. Four zones: capability progress (still in progress · no wallet write here) · this session (lessons w/ tags) · what you can now do · still open + next up.</li>
           </ul>
-          <h4>Soft close</h4>
-          <p>Composer stays active. No "End session" button. Wrap-up is unmetered against the time-box.</p>
+
+          <h4>Where the artifact lives</h4>
+          <p>The session-landing artifact saves to the <strong>Learning Record</strong> as a session entry — accessible later from the wallet's "session archive". It's durable, not ephemeral.</p>
+
+          <h4>Action items at session close</h4>
+          <p>Soft close + chips: <strong>Continue next lesson</strong> (primary) · <strong>Take a break · back home</strong> · <strong>Browse other pathways</strong> · <strong>Open my wallet</strong>. No "End session" button — the learner picks where they go. Composer stays active for anything else.</p>
+
+          <p style="font-size: 11px; color: var(--text-tertiary); font-style: italic; border-top: 1px dashed var(--border); padding-top: 8px; margin-top: 8px;">Wrap-up is unmetered against the time-box. The check-in (State A) was the timer hit; the wrap-up is at the learner's pace.</p>
         </div>
       </div>
     </div>
